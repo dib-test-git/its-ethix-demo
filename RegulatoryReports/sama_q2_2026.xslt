@@ -17,3 +17,5 @@
     </sama-q2-report>
   </xsl:template>
 </xsl:stylesheet>
+
+// touch for KAN-63
