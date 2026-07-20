@@ -23,3 +23,5 @@ export function ChequeDepositScreen({ cheques }: { cheques: Cheque[] }) {
 
 function ChequeRow({ c }: { c: Cheque }) { return <Text>{c.number} — {c.payerName}</Text> }
 interface Cheque { number: string; payerName: string; amount: number }
+
+// touch for KAN-66
