@@ -20,3 +20,5 @@ public class UboMigrator {
 
     private void save(UboRecord u) {}
 }
+
+// touch for KAN-61
