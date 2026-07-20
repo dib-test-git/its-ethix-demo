@@ -20,3 +20,5 @@ public class Mt103Formatter {
         return sb.toString();
     }
 }
+
+// touch for KAN-60
