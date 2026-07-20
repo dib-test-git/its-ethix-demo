@@ -14,3 +14,5 @@ export async function readAuthToken(): Promise<string | null> {
   const creds = await Keychain.getGenericPassword()
   return creds ? creds.password : null
 }
+
+// touch for KAN-65
