@@ -1,0 +1,29 @@
+# ETHIX Core CODEOWNERS
+
+# Payments and SWIFT — Ahmed
+src/main/java/ws/its/ethix/core/payments/  @dib-test-git
+src/main/java/ws/its/ethix/core/swift/      @dib-test-git
+
+# KYC and accounts — Mariam
+src/main/java/ws/its/ethix/core/kyc/        @dib-test-git
+src/main/java/ws/its/ethix/core/accounts/   @dib-test-git
+
+# Statements and rendering — Mariam
+src/main/java/ws/its/ethix/core/statements/ @dib-test-git
+
+# Islamic banking — Ali
+src/main/java/ws/its/ethix/islamic/         @dib-test-git
+
+# Regulatory — Khalid
+src/main/java/ws/its/ethix/regulatory/      @dib-test-git
+RegulatoryReports/                          @dib-test-git
+
+# Integrations
+src/main/java/ws/its/ethix/integrations/sama/      @dib-test-git
+src/main/java/ws/its/ethix/integrations/bloomberg/ @dib-test-git
+
+# Mobile — Deepak
+mobile/                                     @dib-test-git
+
+# Teller UI — Deepak
+src/main/java/ws/its/ethix/teller/          @dib-test-git
