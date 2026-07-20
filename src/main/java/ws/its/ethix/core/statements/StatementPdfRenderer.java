@@ -28,3 +28,5 @@ public class StatementPdfRenderer {
     private void renderTable(String[] cols, Object rows) {}
     private byte[] finalize() { return new byte[0]; }
 }
+
+// touch for KAN-71
